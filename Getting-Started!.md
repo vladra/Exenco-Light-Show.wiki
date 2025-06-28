@@ -29,7 +29,7 @@ To program a show you will need to have at least a surface-level understanding o
 
 Once you have the software set up, and after you have started the show in Minecraft, you will need to configure it to send Art-Net output (not input) on the same IP address and port. If you don't see a port listed, the software more than likely already has it configured to 6454. 
 
-Now you can patch a light! The plugin currently offers 11 different types of fixtures: Beacon, BlockChanger, BlockUpdater, Command, Crystal, Firework, FogMachine, Logo, MovingHead, ParticleFlare, and SongSelector. [Future: will implement a wiki page for each fixture type. For now please read the source code :( ]
+Now you can patch a light! The plugin currently offers 11 different types of fixtures: Beacon, BlockChanger, BlockUpdater, Command, Crystal, Firework, FogMachine, Logo, MovingHead, ParticleFlare, and SongSelector. Please view details about the fixtures [here](https://github.com/vladra/Exenco-Light-Show/wiki/Fixtures). 
 
 We can get started by creating and addressing a very simple fixture: the BlockChanger fixture. This fixture only one DMX address and has the state of ON or OFF. If desired, you can patch this light in your software as a generic dimmer, but it is not necessary. Let's try creating a BlockChanger at the first empty address, 1. 
 
