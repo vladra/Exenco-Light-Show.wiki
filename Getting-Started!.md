@@ -8,14 +8,14 @@ Download the most recent release [here](https://github.com/vladra/Exenco-Light-S
 
 ### Step 2: Configure 
 
-You probably need to edit your config.json file (which should be generated the first time you start your server with this plugin installed). [Future: will add a configuration page on the wiki. For now, please look at the source code :( ] For initial setup, all that matters immediately is the ArtNet section of your config. In the 
+You probably need to edit your config.json file (which should be generated the first time you start your server with this plugin installed).  You can find a sample of this file [here](https://github.com/vladra/Exenco-Light-Show/blob/main/Light-Show/src/main/resources/config.json). [Future: will add a configuration page on the wiki. For now, please look at the source code :( ] For initial setup, all that matters immediately is the ArtNet section of your config. Please look for the following fields:
 ```
 "Address": {
 "Ip": "127.0.0.1",
 "Port": 6454 
 }
 ```  
-fields you will need to change the IP and port that your server is reading Art-Net data from. This is, by default, set to be your local IP address and the 6454 port (the default port for many lighting controllers). This field may not need to be changed if you are running your server and Art-Net server locally. If it is an external address, you may need to do some additional work and use the Redirector. [Future: will add an Art-Net page on the wiki. For now, please read the source code :( ] If you aren't sure what to do, leave this as it is for the time being. 
+Here you will need to change the IP and port that your server is reading Art-Net data from. This is, by default, set to be your local IP address and the 6454 port (the default port for many lighting controllers). This field may not need to be changed if you are running your server and Art-Net server locally. If it is an external address, you may need to do some additional work and use the Redirector. [Future: will add an Art-Net page on the wiki. For now, please read the source code :( ] If you aren't sure what to do, leave this as it is for the time being. 
 
 
 ### Step 3: Receiving Art-Net packets on your server
