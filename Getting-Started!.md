@@ -25,7 +25,7 @@ Once you have set up Art-Net to use the desired IP address, you simply need to r
 
 ### Step 4: Programming your show
 
-To program a show you will need to have at least a surface-level understanding of the DMX512 protocol and how to use a lighting console. This plugin does not support controlling lights in-game and requires a network connection to a lighting console via Art-Net. The original creator of this plugin recommended MagicQ, Dot2, GrandMA2, or GrandMA3 and provided MagicQ .hed and .d4 files to patch your lights with. There is a list of controllers that support Art-Net on this page if you are curious about alternatives: https://dmxking.com/m/support/13-control-software/80-artnet-sacn-software. 
+To program a show you will need to have at least a surface-level understanding of the DMX512 protocol (see my explanation [here](https://github.com/vladra/Exenco-Light-Show/wiki/DMX512-Protocol-Overview)) and how to use a lighting console. This plugin does not support controlling lights in-game and requires a network connection to a lighting console via Art-Net. The original creator of this plugin recommended MagicQ, Dot2, GrandMA2, or GrandMA3 and provided MagicQ .hed and .d4 files to patch your lights with. There is a list of controllers that support Art-Net on this page if you are curious about alternatives: https://dmxking.com/m/support/13-control-software/80-artnet-sacn-software. 
 
 Once you have the software set up, and after you have started the show in Minecraft, you will need to configure it to send Art-Net output (not input) on the same IP address and port. If you don't see a port listed, the software more than likely already has it configured to 6454. 
 
