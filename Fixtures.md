@@ -161,7 +161,7 @@ For the lazy: I haven't seen a fixture that matches these assignments yet, sorry
 
 
 
-# LogoDisplay (NOT WORKING IN 2.0.0)
+# LogoDisplay (WORKING IN 2.0.0)
 Displays a logo or any soft of particle image. They can be set in respective config files.
 
 ## Config
